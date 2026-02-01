@@ -1,0 +1,2 @@
+# GoTraining
+My Go learnings
